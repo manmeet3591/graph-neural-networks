@@ -1,0 +1,7 @@
+torch
+torch-geometric
+nvidia-physicsnemo
+matplotlib
+networkx
+scikit-learn
+numpy
